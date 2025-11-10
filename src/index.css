@@ -1,0 +1,58 @@
+/* ============================================
+   グローバルスタイル
+   Tailwind CSSのベーススタイルをインポート
+   ============================================ */
+
+/* Tailwind CSSのディレクティブ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   カスタムベーススタイル
+   ============================================ */
+
+/* ルート要素の設定 */
+:root {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+  /* カラースキーム */
+  color-scheme: light;
+  
+  /* フォントのレンダリング設定 */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ボディの基本設定 */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* ルートコンテナ */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ============================================
+   カスタムユーティリティクラス
+   ============================================ */
+
+/* スムーズスクロール */
+html {
+  scroll-behavior: smooth;
+}
+
+/* フォーカススタイルのカスタマイズ */
+*:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+  border-radius: 2px;
+}

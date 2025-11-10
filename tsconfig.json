@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    /* 基本オプション */
+    "target": "ES2020",                          // 出力するJavaScriptのバージョン
+    "useDefineForClassFields": true,             // クラスフィールドの最新仕様に準拠
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],    // 使用するライブラリ
+    "module": "ESNext",                          // モジュールシステム
+    "skipLibCheck": true,                        // 型定義ファイルのチェックをスキップ（ビルド高速化）
+
+    /* モジュール解決 */
+    "moduleResolution": "bundler",               // Viteなどのバンドラー用の解決方法
+    "allowImportingTsExtensions": true,          // .ts拡張子付きインポートを許可
+    "resolveJsonModule": true,                   // JSONファイルのインポートを許可
+    "isolatedModules": true,                     // 各ファイルを独立したモジュールとして扱う
+    "noEmit": true,                              // JSファイルを出力しない（Viteが処理）
+    "jsx": "react-jsx",                          // JSXの変換方法（React 17+の新しい形式）
+
+    /* 型チェックの厳格性 */
+    "strict": true,                              // すべての厳格な型チェックを有効化
+    "noUnusedLocals": true,                      // 未使用のローカル変数を検出
+    "noUnusedParameters": true,                  // 未使用のパラメータを検出
+    "noFallthroughCasesInSwitch": true,         // switch文のフォールスルーを検出
+    
+    /* パス設定 */
+    "baseUrl": ".",                              // 絶対パスのベース
+    "paths": {
+      "@/*": ["./src/*"]                         // @でsrcディレクトリにアクセス可能（任意）
+    }
+  },
+  "include": ["src"],                            // コンパイル対象ディレクトリ
+  "references": [{ "path": "./tsconfig.node.json" }]  // Node.js用設定の参照
+}

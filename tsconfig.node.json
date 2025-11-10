@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    /* Node.js環境用の設定 */
+    "composite": true,                           // プロジェクト参照を有効化
+    "skipLibCheck": true,                        // 型定義ファイルのチェックをスキップ
+    "module": "ESNext",                          // モジュールシステム
+    "moduleResolution": "bundler",               // バンドラー用のモジュール解決
+    "allowSyntheticDefaultImports": true        // デフォルトエクスポートのない場合の互換性
+  },
+  "include": ["vite.config.ts"]                  // Vite設定ファイルをコンパイル対象に含める
+}
