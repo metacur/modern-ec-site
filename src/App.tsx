@@ -3,7 +3,7 @@
 // 全体の状態管理とコンポーネントの統合
 // ============================================
 
-import React, { useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import CategoryFilter from './components/CategoryFilter';
@@ -36,8 +36,9 @@ function App() {
   // カートサイドバーの開閉状態
   const [isCartOpen, setIsCartOpen] = useState<boolean>(false);
   
-  // 検索キーワード
-  const [searchQuery, setSearchQuery] = useState<string>('');
+  // 検索キーワード（将来の機能拡張用）
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const [searchQuery, _setSearchQuery] = useState<string>('');
   
   // お気に入り商品のID配列
   const [favorites, setFavorites] = useState<number[]>([]);
